@@ -14,7 +14,7 @@
     "dist"
   ],
   "scripts": {
-    "build": "npx tsc -b --force",
+    "build": "node init && npx tsc -b --force",
     "test": "echo \"No tests\" && exit 0",
     "prepack": "npx tsc -b"
   },
